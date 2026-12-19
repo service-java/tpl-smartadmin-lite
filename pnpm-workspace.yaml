@@ -1,0 +1,3 @@
+# 独立仓：本前端依赖自带版本矩阵，不继承主仓 catalog / overrides。
+packages:
+  - 'tpl-vue3-admin-smartadmin-js'

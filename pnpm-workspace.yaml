@@ -3,3 +3,7 @@ packages:
   - 'tpl-vue3-admin-smartadmin-js'
   - 'tpl-vue3-admin-smartadmin-ts'
   - 'tpl-vue3-uniapp-smartadmin'
+
+onlyBuiltDependencies:
+  - esbuild
+  - vue-demi
